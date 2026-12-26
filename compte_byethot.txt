@@ -1,0 +1,37 @@
+Control panel
+Username
+b32_43781208
+Password
+••••••••••
+
+URL
+cpanel.byethost32.com
+
+MySQL
+Username
+b32_43781208
+Password
+••••••••••
+
+Hostname
+sql211.byethost32.com
+
+FTP
+Username
+b32_43781208
+Password
+••••••••••
+
+Hostname
+ftp.byethost32.com
+Copy
+Your website
+Address
+alioune-kane.byethost32.com
+Open control panel
+Visit your website
+Thank you for choosing us to host your websites.
+
+byethost32.com hosting services 2026
+
+
